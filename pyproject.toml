@@ -1,0 +1,14 @@
+[project]
+name = "crosschain-message-invariant"
+version = "0.1.0"
+description = "GenLayer Intelligent Contract for cross-chain bridge payload semantic parity verification"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=8.0.0",
+    "genvm-linter>=0.11.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

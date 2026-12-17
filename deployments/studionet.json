@@ -1,0 +1,13 @@
+{
+  "network": "studionet",
+  "chainId": "61999",
+  "contractName": "CrossChainMessageInvariant",
+  "contractPath": "contracts/CrossChainMessageInvariant.py",
+  "contractAddress": "0x5f5cCaF70C4B72B4e5b50c059c0D2D5859b94782",
+  "deployerAddress": "0x6A6916cFe543A8eCA9fC62981C407d4eB997D775",
+  "deploymentTransactionHash": "0xac3e4cebafe92dd2cc8cd795e845bf2ea92df3dc9534e2a119aff3bdb8e5fe4a",
+  "runnerVersion": "v0.2.16",
+  "runnerHash": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+  "status": "DEPLOYED_AND_VERIFIED",
+  "lastVerifiedAt": "2026-12-17T07:12:00+07:00"
+}

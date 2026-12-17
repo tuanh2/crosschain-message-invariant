@@ -1,0 +1,2 @@
+# Architectural Originality: CrossChainMessageInvariant
+Distinct from DAO rule graphs (`PolicyConflictRegistry`), external ERC spec fetchers (`ERCComplianceGate`), DAO calldata guards (`CalldataIntentGuard`), and EIP-712 wallet signature guards (`PermitRiskSentinel`), `CrossChainMessageInvariant` verifies **cross-chain heterogeneous bridge message parity** (source-chain dispatch vs destination-chain handler across differing decimal scales and address encodings) and exposes a pausable bridge-router gate.
